@@ -32,7 +32,7 @@ os.makedirs("data", exist_ok=True)
 
 # 1. LOAD 
 DATA_FILE = "data/capstone_accounting.csv"
-df = pd.read_csv(DATA_FILE, skiprows=1)
+df = pd.read_csv(DATA_FILE)
 print("Raw shape:", df.shape)
 
 # 2. CLEAN
@@ -92,7 +92,7 @@ plt.ylabel("Expense Category")
 plt.tight_layout()
 plt.savefig("charts/q1_spend_by_category.png", dpi=150)
 plt.close()
-# Finding: [Fill in top department and expense category after running]
+# Finding: Information Technology ($4,816,718.72) and Marketing ($3,800,676.44) were the highest-spending departments, while Software ($5,929,225.35) and Consulting ($5,214,608.78) drove the largest share of expense category spend across 2025.
 
 # 6. BUSINESS QUESTION 2
 # How do average days to pay and late-invoice rates compare across Net 15, Net 30, and Net 60 payment terms?
@@ -112,7 +112,7 @@ plt.xticks(rotation=0)
 plt.tight_layout()
 plt.savefig("charts/q2_late_rate_by_terms.png", dpi=150)
 plt.close()
-# Finding: [Fill in how late rates compare across Net 15, 30, and 60 after running]
+# Finding: Net 15 invoices had the highest late-payment rate at 51.6% (averaging 19.5 days to pay), compared to 27.7% for Net 30 (28.1 days) and 25.0% for Net 60 (57.1 days), showing that shorter payment windows are missed nearly twice as often.
 
 # 7. BUSINESS QUESTION 3
 # Are there seasonal spikes or dips in accounts payable spending across months in 2025?
@@ -130,7 +130,7 @@ plt.grid(True, linestyle="--", alpha=0.5)
 plt.tight_layout()
 plt.savefig("charts/q3_monthly_spend.png", dpi=150)
 plt.close()
-# Finding: [Fill in peak/lowest spending months after running]
+# Finding: Monthly accounts payable net spend spiked sharply at the start and end of the year—peaking in January ($2,823,170.44) and December ($2,392,072.52)—while dipping to its lowest point in July ($1,227,358.14).
 
 # 8. SAVE CLEAN DATA
 df.to_csv("data/clean_data.csv", index=False)

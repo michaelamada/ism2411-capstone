@@ -457,12 +457,14 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20460,2025-01-30,Ledgerly Cloud,Software,Finance,29532.85,Net 30,30.0,1,1,30,False
 20461,2025-01-30,Skyway Air Partners,Travel,Sales,2414.58,Net 30,14.0,1,1,30,False
 20462,2025-01-30,Northgate Consulting,Consulting,Sales,18607.62,Net 60,59.0,1,1,60,False
+20463,2025-01-30,Suncoast Travel Group,Travel,Operations,4228.64,Net 15,33.0,1,1,15,True
 20464,2025-01-30,Ironwood Machinery,Equipment,Information Technology,3791.41,Net 60,61.0,1,1,60,True
 20465,2025-01-30,Palm Street Creative,Marketing,Marketing,13965.25,Net 30,38.0,1,1,30,True
 20466,2025-01-30,Ybor Deli Co,Meals,Sales,575.19,Net 15,11.0,1,1,15,False
 20467,2025-01-30,Ledgerly Cloud,Software,Finance,16071.42,Net 30,25.0,1,1,30,False
 20468,2025-01-30,Redfern Equipment,Equipment,Information Technology,15374.31,Net 60,56.0,1,1,60,False
 20469,2025-01-30,Suncoast Travel Group,Travel,Marketing,196.45,Net 15,45.0,1,1,15,True
+20470,2025-01-30,Palm Street Creative,Marketing,Marketing,557.11,Net 30,23.0,1,1,30,False
 20471,2025-01-30,Ironwood Machinery,Equipment,Operations,3657.94,Net 60,60.0,1,1,60,False
 20472,2025-01-30,Meridian Advisory,Consulting,Sales,2032.32,Net 60,60.0,1,1,60,False
 20473,2025-01-31,Ledgerly Cloud,Software,Information Technology,36212.47,Net 30,29.0,1,1,30,False
@@ -507,6 +509,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20513,2025-02-02,Redfern Equipment,Equipment,Operations,10959.45,Net 60,53.0,2,1,60,False
 20514,2025-02-02,Skyway Air Partners,Travel,Sales,3744.3,Net 30,35.0,2,1,30,True
 20515,2025-02-02,Ledgerly Cloud,Software,Information Technology,10097.49,Net 30,25.0,2,1,30,False
+20516,2025-02-02,Redfern Equipment,Equipment,Operations,4163.04,Net 60,65.0,2,1,60,True
 20517,2025-02-02,Keystone Print Shop,Office Supplies,Operations,258.54,Net 15,14.0,2,1,15,False
 20518,2025-02-02,Suncoast Travel Group,Travel,Sales,494.37,Net 15,43.0,2,1,15,True
 20519,2025-02-02,Palm Street Creative,Marketing,Information Technology,539.03,Net 30,25.0,2,1,30,False
@@ -522,7 +525,9 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20529,2025-02-04,Cobalt Software Co,Software,Operations,12187.91,Net 30,30.0,2,1,30,False
 20530,2025-02-04,Suncoast Travel Group,Travel,Sales,-155.21,Net 15,15.0,2,1,15,False
 20531,2025-02-04,Palm Street Creative,Marketing,Marketing,3705.93,Net 30,31.0,2,1,30,True
+20532,2025-02-04,Mangrove Catering,Meals,Sales,138.84,Net 15,15.0,2,1,15,False
 20533,2025-02-04,Keystone Print Shop,Office Supplies,Human Resources,21.79,Net 15,9.0,2,1,15,False
+20534,2025-02-04,Northgate Consulting,Consulting,Finance,2077.19,Net 60,50.0,2,1,60,False
 20535,2025-02-04,Ledgerly Cloud,Software,Information Technology,13936.5,Net 30,18.0,2,1,30,False
 20536,2025-02-04,Cobalt Software Co,Software,Sales,7229.31,Net 30,30.0,2,1,30,False
 20537,2025-02-04,Meridian Advisory,Consulting,Operations,21487.7,Net 60,51.0,2,1,60,False
@@ -848,6 +853,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20863,2025-02-26,Lighthouse Media,Marketing,Human Resources,569.82,Net 30,31.0,2,1,30,True
 20864,2025-02-26,Cobalt Software Co,Software,Human Resources,3197.24,Net 30,33.0,2,1,30,True
 20865,2025-02-26,Lighthouse Media,Marketing,Human Resources,2176.58,Net 30,29.0,2,1,30,False
+20866,2025-02-26,Cobalt Software Co,Software,Information Technology,959.9,Net 30,26.0,2,1,30,False
 20867,2025-02-26,Keystone Print Shop,Office Supplies,Finance,308.17,Net 15,4.0,2,1,15,False
 20868,2025-02-26,Harbor Point Supply,Office Supplies,Finance,23.22,Net 30,30.0,2,1,30,False
 20869,2025-02-26,Redfern Equipment,Equipment,Information Technology,768.79,Net 60,61.0,2,1,60,True
@@ -866,6 +872,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20882,2025-02-27,Keystone Print Shop,Office Supplies,Marketing,205.52,Net 15,20.0,2,1,15,True
 20883,2025-02-27,Meridian Advisory,Consulting,Finance,14600.86,Net 60,51.0,2,1,60,False
 20884,2025-02-27,Cobalt Software Co,Software,Operations,4956.13,Net 30,24.0,2,1,30,False
+20885,2025-02-27,Palm Street Creative,Marketing,Operations,722.87,Net 30,31.0,2,1,30,True
 20886,2025-02-27,Suncoast Travel Group,Travel,Sales,651.1,Net 15,3.0,2,1,15,False
 20887,2025-02-27,Meridian Advisory,Consulting,Finance,2744.83,Net 60,60.0,2,1,60,False
 20888,2025-02-27,Redfern Equipment,Equipment,Information Technology,17703.54,Net 60,57.0,2,1,60,False
@@ -940,6 +947,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 20957,2025-03-03,Mangrove Catering,Meals,Sales,813.75,Net 15,5.0,3,1,15,False
 20958,2025-03-03,Lighthouse Media,Marketing,Marketing,4956.5,Net 30,27.0,3,1,30,False
 20959,2025-03-04,Cobalt Software Co,Software,Information Technology,20740.25,Net 30,36.0,3,1,30,True
+20960,2025-03-04,Palm Street Creative,Marketing,Finance,5196.9,Net 30,28.0,3,1,30,False
 20961,2025-03-04,Lighthouse Media,Marketing,Marketing,3923.59,Net 30,29.0,3,1,30,False
 20962,2025-03-04,Skyway Air Partners,Travel,Sales,244.76,Net 30,24.0,3,1,30,False
 20963,2025-03-04,Redfern Equipment,Equipment,Operations,7042.12,Net 60,60.0,3,1,60,False
@@ -995,6 +1003,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21013,2025-03-08,Harbor Point Supply,Office Supplies,Finance,610.27,Net 30,23.0,3,1,30,False
 21014,2025-03-08,Skyway Air Partners,Travel,Finance,455.08,Net 30,35.0,3,1,30,True
 21015,2025-03-08,Keystone Print Shop,Office Supplies,Information Technology,131.11,Net 15,16.0,3,1,15,True
+21016,2025-03-08,Ledgerly Cloud,Software,Information Technology,23150.53,Net 30,29.0,3,1,30,False
 21017,2025-03-08,Northgate Consulting,Consulting,Finance,2152.68,Net 60,56.0,3,1,60,False
 21018,2025-03-08,Harbor Point Supply,Office Supplies,Operations,101.7,Net 30,30.0,3,1,30,False
 21019,2025-03-08,Bayside Telecom,Utilities,Operations,300.34,Net 30,28.0,3,1,30,False
@@ -1090,6 +1099,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21109,2025-03-14,Ironwood Machinery,Equipment,Information Technology,2440.87,Net 60,55.0,3,1,60,False
 21110,2025-03-14,Ledgerly Cloud,Software,Information Technology,20808.47,Net 30,30.0,3,1,30,False
 21111,2025-03-14,Mangrove Catering,Meals,Human Resources,155.94,Net 15,35.0,3,1,15,True
+21112,2025-03-14,Ledgerly Cloud,Software,Information Technology,246.67,Net 30,24.0,3,1,30,False
 21113,2025-03-14,Keystone Print Shop,Office Supplies,Operations,543.43,Net 15,9.0,3,1,15,False
 21114,2025-03-14,Suncoast Travel Group,Travel,Marketing,269.14,Net 15,14.0,3,1,15,False
 21115,2025-03-14,Lighthouse Media,Marketing,Marketing,1212.96,Net 30,34.0,3,1,30,True
@@ -1127,6 +1137,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21147,2025-03-17,Keystone Print Shop,Office Supplies,Finance,20.51,Net 15,16.0,3,1,15,True
 21148,2025-03-17,Skyway Air Partners,Travel,Sales,4102.7,Net 30,23.0,3,1,30,False
 21149,2025-03-17,Skyway Air Partners,Travel,Operations,1967.68,Net 30,24.0,3,1,30,False
+21150,2025-03-17,Ybor Deli Co,Meals,Finance,85.03,Net 15,7.0,3,1,15,False
 21151,2025-03-17,Palm Street Creative,Marketing,Operations,12577.8,Net 30,24.0,3,1,30,False
 21152,2025-03-17,Northgate Consulting,Consulting,Operations,32670.54,Net 60,55.0,3,1,60,False
 21153,2025-03-17,Cobalt Software Co,Software,Finance,503.97,Net 30,20.0,3,1,30,False
@@ -1153,6 +1164,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21174,2025-03-18,Ironwood Machinery,Equipment,Information Technology,1784.58,Net 60,60.0,3,1,60,False
 21175,2025-03-18,Keystone Print Shop,Office Supplies,Operations,775.0,Net 15,4.0,3,1,15,False
 21176,2025-03-18,Bayside Telecom,Utilities,Operations,3825.98,Net 30,27.0,3,1,30,False
+21177,2025-03-19,Palm Street Creative,Marketing,Marketing,2288.64,Net 30,41.0,3,1,30,True
 21178,2025-03-19,Northgate Consulting,Consulting,Human Resources,29565.51,Net 60,56.0,3,1,60,False
 21179,2025-03-19,Skyway Air Partners,Travel,Sales,1911.63,Net 30,26.0,3,1,30,False
 21180,2025-03-19,Ironwood Machinery,Equipment,Information Technology,13560.89,Net 60,58.0,3,1,60,False
@@ -1270,6 +1282,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21292,2025-03-27,Ledgerly Cloud,Software,Information Technology,8372.75,Net 30,19.0,3,1,30,False
 21293,2025-03-27,Palm Street Creative,Marketing,Marketing,4534.32,Net 30,25.0,3,1,30,False
 21294,2025-03-27,Mangrove Catering,Meals,Sales,105.44,Net 15,30.0,3,1,15,True
+21295,2025-03-27,Skyway Air Partners,Travel,Marketing,214.42,Net 30,26.0,3,1,30,False
 21296,2025-03-27,Pelican Utilities,Utilities,Sales,3395.7,Net 15,16.0,3,1,15,True
 21297,2025-03-27,Skyway Air Partners,Travel,Sales,2736.56,Net 30,34.0,3,1,30,True
 21298,2025-03-28,Harbor Point Supply,Office Supplies,Operations,27.37,Net 30,28.0,3,1,30,False
@@ -1449,6 +1462,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21472,2025-04-10,Northgate Consulting,Consulting,Information Technology,31684.11,Net 60,68.0,4,2,60,True
 21473,2025-04-10,Suncoast Travel Group,Travel,Marketing,203.74,Net 15,8.0,4,2,15,False
 21474,2025-04-10,Harbor Point Supply,Office Supplies,Human Resources,23.35,Net 30,27.0,4,2,30,False
+21475,2025-04-10,Northgate Consulting,Consulting,Finance,2014.61,Net 60,58.0,4,2,60,False
 21476,2025-04-10,Keystone Print Shop,Office Supplies,Marketing,105.76,Net 15,10.0,4,2,15,False
 21477,2025-04-11,Ironwood Machinery,Equipment,Operations,7279.46,Net 60,53.0,4,2,60,False
 21478,2025-04-11,Cobalt Software Co,Software,Finance,107.94,Net 30,22.0,4,2,30,False
@@ -1568,6 +1582,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21593,2025-04-19,Lighthouse Media,Marketing,Sales,10044.91,Net 30,29.0,4,2,30,False
 21595,2025-04-19,Palm Street Creative,Marketing,Sales,3317.31,Net 30,34.0,4,2,30,True
 21596,2025-04-19,Mangrove Catering,Meals,Sales,190.08,Net 15,12.0,4,2,15,False
+21597,2025-04-19,Northgate Consulting,Consulting,Human Resources,2003.78,Net 60,59.0,4,2,60,False
 21598,2025-04-19,Keystone Print Shop,Office Supplies,Operations,195.41,Net 15,27.0,4,2,15,True
 21599,2025-04-19,Harbor Point Supply,Office Supplies,Operations,35.02,Net 30,32.0,4,2,30,True
 21600,2025-04-19,Ybor Deli Co,Meals,Finance,429.76,Net 15,10.0,4,2,15,False
@@ -1580,6 +1595,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21607,2025-04-20,Suncoast Travel Group,Travel,Operations,406.09,Net 15,7.0,4,2,15,False
 21608,2025-04-20,Cobalt Software Co,Software,Information Technology,10318.32,Net 30,24.0,4,2,30,False
 21609,2025-04-20,Cobalt Software Co,Software,Unknown,4661.53,Net 30,29.0,4,2,30,False
+21610,2025-04-20,Meridian Advisory,Consulting,Finance,2059.18,Net 60,57.0,4,2,60,False
 21611,2025-04-20,Pelican Utilities,Utilities,Finance,2865.72,Net 15,4.0,4,2,15,False
 21612,2025-04-20,Palm Street Creative,Marketing,Sales,14211.64,Net 30,38.0,4,2,30,True
 21613,2025-04-20,Suncoast Travel Group,Travel,Sales,2869.52,Net 15,8.0,4,2,15,False
@@ -1607,6 +1623,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21635,2025-04-22,Lighthouse Media,Marketing,Marketing,1593.88,Net 30,27.0,4,2,30,False
 21636,2025-04-22,Skyway Air Partners,Travel,Marketing,213.15,Net 30,23.0,4,2,30,False
 21637,2025-04-22,Lighthouse Media,Marketing,Marketing,13645.33,Net 30,22.0,4,2,30,False
+21638,2025-04-22,Cobalt Software Co,Software,Information Technology,12748.49,Net 30,37.0,4,2,30,True
 21639,2025-04-22,Northgate Consulting,Consulting,Human Resources,2913.31,Net 60,55.0,4,2,60,False
 21640,2025-04-22,Redfern Equipment,Equipment,Information Technology,5875.68,Net 60,55.0,4,2,60,False
 21641,2025-04-22,Northgate Consulting,Consulting,Sales,2673.32,Net 60,59.0,4,2,60,False
@@ -1617,6 +1634,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21646,2025-04-23,Cobalt Software Co,Software,Information Technology,134.6,Net 30,26.0,4,2,30,False
 21647,2025-04-24,Ybor Deli Co,Meals,Human Resources,249.22,Net 15,20.0,4,2,15,True
 21648,2025-04-24,Pelican Utilities,Utilities,Information Technology,5837.63,Net 15,11.0,4,2,15,False
+21649,2025-04-24,Keystone Print Shop,Office Supplies,Operations,33.05,Net 15,33.0,4,2,15,True
 21650,2025-04-24,Lighthouse Media,Marketing,Marketing,9100.48,Net 30,20.0,4,2,30,False
 21651,2025-04-24,Redfern Equipment,Equipment,Operations,3537.44,Net 60,54.0,4,2,60,False
 21652,2025-04-24,Mangrove Catering,Meals,Human Resources,237.97,Net 15,6.0,4,2,15,False
@@ -1652,6 +1670,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21682,2025-04-27,Mangrove Catering,Meals,Finance,33.02,Net 15,29.0,4,2,15,True
 21683,2025-04-27,Suncoast Travel Group,Travel,Marketing,151.47,Net 15,15.0,4,2,15,False
 21684,2025-04-27,Mangrove Catering,Meals,Sales,954.64,Net 15,15.0,4,2,15,False
+21685,2025-04-27,Skyway Air Partners,Travel,Sales,3783.18,Net 30,26.0,4,2,30,False
 21686,2025-04-27,Cobalt Software Co,Software,Marketing,24086.03,Net 30,25.0,4,2,30,False
 21687,2025-04-27,Ybor Deli Co,Meals,Sales,81.15,Net 15,16.0,4,2,15,True
 21688,2025-04-27,Ironwood Machinery,Equipment,Operations,15107.97,Net 60,58.0,4,2,60,False
@@ -1839,6 +1858,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 21871,2025-05-13,Ybor Deli Co,Meals,Sales,214.07,Net 15,31.0,5,2,15,True
 21872,2025-05-13,Redfern Equipment,Equipment,Information Technology,1446.4,Net 60,52.0,5,2,60,False
 21873,2025-05-13,Pelican Utilities,Utilities,Sales,5836.12,Net 15,20.0,5,2,15,True
+21874,2025-05-13,Ledgerly Cloud,Software,Information Technology,324.79,Net 30,33.0,5,2,30,True
 21875,2025-05-13,Ybor Deli Co,Meals,Sales,170.55,Net 15,14.0,5,2,15,False
 21876,2025-05-13,Keystone Print Shop,Office Supplies,Finance,510.99,Net 15,18.0,5,2,15,True
 21877,2025-05-13,Bayside Telecom,Utilities,Sales,1507.23,Net 30,21.0,5,2,30,False
@@ -2001,6 +2021,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22035,2025-05-28,Lighthouse Media,Marketing,Human Resources,577.83,Net 30,28.0,5,2,30,False
 22036,2025-05-28,Keystone Print Shop,Office Supplies,Human Resources,162.73,Net 15,16.0,5,2,15,True
 22037,2025-05-28,Lighthouse Media,Marketing,Marketing,5074.8,Net 30,33.0,5,2,30,True
+22038,2025-05-28,Harbor Point Supply,Office Supplies,Operations,673.66,Net 30,23.0,5,2,30,False
 22039,2025-05-28,Northgate Consulting,Consulting,Operations,7017.52,Net 60,59.0,5,2,60,False
 22040,2025-05-28,Pelican Utilities,Utilities,Operations,2068.56,Net 15,18.0,5,2,15,True
 22041,2025-05-28,Northgate Consulting,Consulting,Finance,2003.36,Net 60,64.0,5,2,60,True
@@ -2200,6 +2221,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22236,2025-06-11,Ybor Deli Co,Meals,Sales,44.59,Net 15,13.0,6,2,15,False
 22237,2025-06-12,Ybor Deli Co,Meals,Sales,109.97,Net 15,15.0,6,2,15,False
 22238,2025-06-12,Skyway Air Partners,Travel,Marketing,618.64,Net 30,35.0,6,2,30,True
+22239,2025-06-12,Skyway Air Partners,Travel,Sales,1276.15,Net 30,20.0,6,2,30,False
 22240,2025-06-12,Northgate Consulting,Consulting,Human Resources,12568.13,Net 60,63.0,6,2,60,True
 22241,2025-06-12,Ironwood Machinery,Equipment,Marketing,302.15,Net 60,58.0,6,2,60,False
 22242,2025-06-12,Skyway Air Partners,Travel,Operations,189.85,Net 30,30.0,6,2,30,False
@@ -2241,6 +2263,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22278,2025-06-15,Northgate Consulting,Consulting,Finance,21839.57,Net 60,48.0,6,2,60,False
 22279,2025-06-15,Palm Street Creative,Marketing,Information Technology,1686.04,Net 30,26.0,6,2,30,False
 22280,2025-06-15,Cobalt Software Co,Software,Information Technology,1340.09,Net 30,23.0,6,2,30,False
+22281,2025-06-15,Harbor Point Supply,Office Supplies,Marketing,334.01,Net 30,30.0,6,2,30,False
 22282,2025-06-15,Skyway Air Partners,Travel,Marketing,462.82,Net 30,29.0,6,2,30,False
 22283,2025-06-16,Ledgerly Cloud,Software,Information Technology,495.68,Net 30,24.0,6,2,30,False
 22284,2025-06-16,Lighthouse Media,Marketing,Marketing,614.68,Net 30,25.0,6,2,30,False
@@ -2256,6 +2279,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22295,2025-06-16,Redfern Equipment,Equipment,Information Technology,4875.2,Net 60,56.0,6,2,60,False
 22296,2025-06-17,Ledgerly Cloud,Software,Marketing,186.15,Net 30,27.0,6,2,30,False
 22297,2025-06-17,Palm Street Creative,Marketing,Marketing,2370.39,Net 30,17.0,6,2,30,False
+22298,2025-06-17,Bayside Telecom,Utilities,Human Resources,548.83,Net 30,25.0,6,2,30,False
 22299,2025-06-17,Northgate Consulting,Consulting,Marketing,22250.24,Net 60,60.0,6,2,60,False
 22300,2025-06-17,Ybor Deli Co,Meals,Human Resources,39.94,Net 15,16.0,6,2,15,True
 22301,2025-06-17,Lighthouse Media,Marketing,Marketing,561.91,Net 30,30.0,6,2,30,False
@@ -2435,7 +2459,9 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22478,2025-07-02,Ledgerly Cloud,Software,Information Technology,5824.9,Net 30,35.0,7,3,30,True
 22479,2025-07-03,Keystone Print Shop,Office Supplies,Finance,120.2,Net 15,21.0,7,3,15,True
 22480,2025-07-03,Northgate Consulting,Consulting,Information Technology,16469.04,Net 60,57.0,7,3,60,False
+22481,2025-07-03,Skyway Air Partners,Travel,Sales,1576.48,Net 30,27.0,7,3,30,False
 22482,2025-07-03,Keystone Print Shop,Office Supplies,Unknown,52.14,Net 15,35.0,7,3,15,True
+22483,2025-07-03,Meridian Advisory,Consulting,Human Resources,18666.51,Net 60,29.0,7,3,60,False
 22484,2025-07-03,Mangrove Catering,Meals,Human Resources,66.52,Net 15,9.0,7,3,15,False
 22485,2025-07-03,Bayside Telecom,Utilities,Finance,2257.38,Net 30,30.0,7,3,30,False
 22486,2025-07-03,Ybor Deli Co,Meals,Marketing,173.97,Net 15,7.0,7,3,15,False
@@ -2673,6 +2699,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22721,2025-07-26,Cobalt Software Co,Software,Information Technology,6783.39,Net 30,28.0,7,3,30,False
 22722,2025-07-26,Suncoast Travel Group,Travel,Sales,2879.61,Net 15,20.0,7,3,15,True
 22723,2025-07-26,Ironwood Machinery,Equipment,Sales,15448.13,Net 60,55.0,7,3,60,False
+22724,2025-07-26,Bayside Telecom,Utilities,Finance,375.46,Net 30,20.0,7,3,30,False
 22725,2025-07-26,Keystone Print Shop,Office Supplies,Marketing,115.81,Net 15,14.0,7,3,15,False
 22726,2025-07-26,Skyway Air Partners,Travel,Sales,150.0,Net 30,31.0,7,3,30,True
 22727,2025-07-27,Harbor Point Supply,Office Supplies,Operations,405.24,Net 30,25.0,7,3,30,False
@@ -2889,6 +2916,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 22940,2025-08-14,Ybor Deli Co,Meals,Sales,804.92,Net 15,6.0,8,3,15,False
 22941,2025-08-14,Suncoast Travel Group,Travel,Marketing,299.82,Net 15,28.0,8,3,15,True
 22942,2025-08-14,Ledgerly Cloud,Software,Unknown,2359.16,Net 30,33.0,8,3,30,True
+22943,2025-08-14,Northgate Consulting,Consulting,Finance,28048.56,Net 60,61.0,8,3,60,True
 22944,2025-08-14,Ironwood Machinery,Equipment,Information Technology,16513.29,Net 60,62.0,8,3,60,True
 22945,2025-08-14,Ledgerly Cloud,Software,Information Technology,479.56,Net 30,28.0,8,3,30,False
 22946,2025-08-14,Redfern Equipment,Equipment,Information Technology,3778.41,Net 60,60.0,8,3,60,False
@@ -3017,6 +3045,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23069,2025-08-26,Pelican Utilities,Utilities,Operations,997.56,Net 15,10.0,8,3,15,False
 23070,2025-08-26,Ledgerly Cloud,Software,Information Technology,702.92,Net 30,21.0,8,3,30,False
 23071,2025-08-26,Cobalt Software Co,Software,Information Technology,13472.1,Net 30,25.0,8,3,30,False
+23072,2025-08-26,Meridian Advisory,Consulting,Human Resources,14091.93,Net 60,53.0,8,3,60,False
 23073,2025-08-26,Palm Street Creative,Marketing,Marketing,2996.39,Net 30,30.0,8,3,30,False
 23074,2025-08-26,Ybor Deli Co,Meals,Sales,152.05,Net 15,28.0,8,3,15,True
 23075,2025-08-27,Suncoast Travel Group,Travel,Sales,1601.87,Net 15,42.0,8,3,15,True
@@ -3386,8 +3415,10 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23443,2025-09-24,Suncoast Travel Group,Travel,Sales,2405.62,Net 15,20.0,9,3,15,True
 23444,2025-09-24,Mangrove Catering,Meals,Sales,540.18,Net 15,17.0,9,3,15,True
 23445,2025-09-24,Palm Street Creative,Marketing,Marketing,718.1,Net 30,23.0,9,3,30,False
+23446,2025-09-24,Ironwood Machinery,Equipment,Operations,3071.55,Net 60,63.0,9,3,60,True
 23447,2025-09-24,Meridian Advisory,Consulting,Information Technology,2121.24,Net 60,60.0,9,3,60,False
 23448,2025-09-25,Suncoast Travel Group,Travel,Marketing,4498.01,Net 15,50.0,9,3,15,True
+23449,2025-09-25,Pelican Utilities,Utilities,Operations,2448.73,Net 15,15.0,9,3,15,False
 23450,2025-09-25,Redfern Equipment,Equipment,Information Technology,4528.46,Net 60,58.0,9,3,60,False
 23451,2025-09-25,Northgate Consulting,Consulting,Human Resources,39969.22,Net 60,66.0,9,3,60,True
 23452,2025-09-25,Harbor Point Supply,Office Supplies,Operations,200.0,Net 30,28.0,9,3,30,False
@@ -3492,6 +3523,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23552,2025-10-02,Pelican Utilities,Utilities,Operations,446.55,Net 15,24.0,10,4,15,True
 23553,2025-10-02,Harbor Point Supply,Office Supplies,Finance,204.24,Net 30,36.0,10,4,30,True
 23554,2025-10-03,Ybor Deli Co,Meals,Sales,128.91,Net 15,25.0,10,4,15,True
+23555,2025-10-03,Lighthouse Media,Marketing,Marketing,1741.91,Net 30,26.0,10,4,30,False
 23556,2025-10-03,Lighthouse Media,Marketing,Human Resources,5781.14,Net 30,28.0,10,4,30,False
 23557,2025-10-03,Palm Street Creative,Marketing,Operations,1673.28,Net 30,25.0,10,4,30,False
 23558,2025-10-03,Meridian Advisory,Consulting,Finance,2000.13,Net 60,60.0,10,4,60,False
@@ -3530,12 +3562,14 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23591,2025-10-05,Ledgerly Cloud,Software,Information Technology,14187.69,Net 30,26.0,10,4,30,False
 23592,2025-10-05,Ybor Deli Co,Meals,Marketing,144.43,Net 15,13.0,10,4,15,False
 23593,2025-10-05,Cobalt Software Co,Software,Operations,13172.37,Net 30,34.0,10,4,30,True
+23594,2025-10-05,Harbor Point Supply,Office Supplies,Marketing,34.99,Net 30,27.0,10,4,30,False
 23595,2025-10-05,Meridian Advisory,Consulting,Human Resources,3650.91,Net 60,53.0,10,4,60,False
 23596,2025-10-05,Cobalt Software Co,Software,Human Resources,225.69,Net 30,27.0,10,4,30,False
 23597,2025-10-05,Skyway Air Partners,Travel,Sales,711.8,Net 30,35.0,10,4,30,True
 23598,2025-10-05,Ybor Deli Co,Meals,Finance,40.83,Net 15,28.0,10,4,15,True
 23599,2025-10-05,Ybor Deli Co,Meals,Sales,31.22,Net 15,15.0,10,4,15,False
 23600,2025-10-05,Skyway Air Partners,Travel,Sales,4477.85,Net 30,32.0,10,4,30,True
+23601,2025-10-05,Cobalt Software Co,Software,Finance,19001.27,Net 30,24.0,10,4,30,False
 23602,2025-10-06,Northgate Consulting,Consulting,Operations,23569.54,Net 60,52.0,10,4,60,False
 23603,2025-10-06,Cobalt Software Co,Software,Finance,610.28,Net 30,28.0,10,4,30,False
 23604,2025-10-06,Suncoast Travel Group,Travel,Sales,-130.87,Net 15,52.0,10,4,15,True
@@ -3607,6 +3641,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23671,2025-10-10,Suncoast Travel Group,Travel,Finance,416.03,Net 15,28.0,10,4,15,True
 23672,2025-10-10,Harbor Point Supply,Office Supplies,Sales,593.68,Net 30,29.0,10,4,30,False
 23673,2025-10-10,Skyway Air Partners,Travel,Sales,1144.36,Net 30,30.0,10,4,30,False
+23674,2025-10-10,Suncoast Travel Group,Travel,Sales,257.12,Net 15,26.0,10,4,15,True
 23675,2025-10-10,Mangrove Catering,Meals,Sales,461.21,Net 15,10.0,10,4,15,False
 23676,2025-10-10,Meridian Advisory,Consulting,Human Resources,3072.07,Net 60,58.0,10,4,60,False
 23677,2025-10-10,Ybor Deli Co,Meals,Sales,105.59,Net 15,13.0,10,4,15,False
@@ -3816,6 +3851,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23883,2025-10-26,Ironwood Machinery,Equipment,Human Resources,782.97,Net 60,60.0,10,4,60,False
 23884,2025-10-26,Ironwood Machinery,Equipment,Operations,465.86,Net 60,50.0,10,4,60,False
 23885,2025-10-26,Skyway Air Partners,Travel,Marketing,243.41,Net 30,29.0,10,4,30,False
+23886,2025-10-27,Bayside Telecom,Utilities,Operations,306.22,Net 30,26.0,10,4,30,False
 23887,2025-10-27,Cobalt Software Co,Software,Finance,8155.02,Net 30,23.0,10,4,30,False
 23888,2025-10-27,Keystone Print Shop,Office Supplies,Unknown,65.37,Net 15,7.0,10,4,15,False
 23889,2025-10-27,Palm Street Creative,Marketing,Finance,777.0,Net 30,18.0,10,4,30,False
@@ -3902,6 +3938,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 23971,2025-11-01,Suncoast Travel Group,Travel,Marketing,2342.19,Net 15,55.0,11,4,15,True
 23972,2025-11-01,Keystone Print Shop,Office Supplies,Sales,-65.09,Net 15,8.0,11,4,15,False
 23973,2025-11-01,Skyway Air Partners,Travel,Sales,2724.1,Net 30,33.0,11,4,30,True
+23974,2025-11-02,Keystone Print Shop,Office Supplies,Finance,383.75,Net 15,29.0,11,4,15,True
 23975,2025-11-02,Ledgerly Cloud,Software,Marketing,1058.67,Net 30,26.0,11,4,30,False
 23976,2025-11-02,Bayside Telecom,Utilities,Operations,2698.7,Net 30,25.0,11,4,30,False
 23977,2025-11-02,Palm Street Creative,Marketing,Sales,513.97,Net 30,20.0,11,4,30,False
@@ -4068,8 +4105,10 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24141,2025-11-13,Harbor Point Supply,Office Supplies,Human Resources,20.0,Net 30,22.0,11,4,30,False
 24142,2025-11-13,Ironwood Machinery,Equipment,Human Resources,482.27,Net 60,62.0,11,4,60,True
 24143,2025-11-13,Suncoast Travel Group,Travel,Human Resources,263.52,Net 15,14.0,11,4,15,False
+24144,2025-11-14,Suncoast Travel Group,Travel,Marketing,708.24,Net 15,37.0,11,4,15,True
 24145,2025-11-14,Lighthouse Media,Marketing,Operations,7736.52,Net 30,22.0,11,4,30,False
 24146,2025-11-14,Mangrove Catering,Meals,Human Resources,29.15,Net 15,22.0,11,4,15,True
+24147,2025-11-14,Ironwood Machinery,Equipment,Human Resources,784.89,Net 60,60.0,11,4,60,False
 24148,2025-11-14,Ledgerly Cloud,Software,Information Technology,17385.07,Net 30,30.0,11,4,30,False
 24149,2025-11-14,Northgate Consulting,Consulting,Human Resources,7592.94,Net 60,55.0,11,4,60,False
 24150,2025-11-14,Meridian Advisory,Consulting,Marketing,5427.75,Net 60,57.0,11,4,60,False
@@ -4192,6 +4231,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24268,2025-11-21,Pelican Utilities,Utilities,Operations,504.59,Net 15,10.0,11,4,15,False
 24269,2025-11-21,Ybor Deli Co,Meals,Marketing,580.24,Net 15,14.0,11,4,15,False
 24270,2025-11-21,Mangrove Catering,Meals,Finance,807.41,Net 15,10.0,11,4,15,False
+24271,2025-11-22,Ironwood Machinery,Equipment,Information Technology,12511.93,Net 60,61.0,11,4,60,True
 24272,2025-11-22,Harbor Point Supply,Office Supplies,Finance,233.2,Net 30,35.0,11,4,30,True
 24273,2025-11-22,Meridian Advisory,Consulting,Unknown,9061.77,Net 60,61.0,11,4,60,True
 24274,2025-11-22,Ledgerly Cloud,Software,Information Technology,5103.07,Net 30,30.0,11,4,30,False
@@ -4219,12 +4259,14 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24297,2025-11-24,Ledgerly Cloud,Software,Finance,16774.84,Net 30,30.0,11,4,30,False
 24298,2025-11-24,Suncoast Travel Group,Travel,Sales,360.64,Net 15,15.0,11,4,15,False
 24299,2025-11-24,Suncoast Travel Group,Travel,Marketing,4332.71,Net 15,25.0,11,4,15,True
+24300,2025-11-24,Skyway Air Partners,Travel,Information Technology,1890.19,Net 30,22.0,11,4,30,False
 24301,2025-11-24,Lighthouse Media,Marketing,Marketing,569.87,Net 30,35.0,11,4,30,True
 24302,2025-11-24,Ybor Deli Co,Meals,Information Technology,161.85,Net 15,32.0,11,4,15,True
 24303,2025-11-24,Keystone Print Shop,Office Supplies,Human Resources,183.18,Net 15,11.0,11,4,15,False
 24304,2025-11-24,Ironwood Machinery,Equipment,Marketing,-161.79,Net 60,55.0,11,4,60,False
 24305,2025-11-24,Ybor Deli Co,Meals,Sales,25.82,Net 15,21.0,11,4,15,True
 24306,2025-11-25,Lighthouse Media,Marketing,Marketing,4035.7,Net 30,20.0,11,4,30,False
+24307,2025-11-25,Keystone Print Shop,Office Supplies,Operations,485.11,Net 15,28.0,11,4,15,True
 24308,2025-11-25,Ironwood Machinery,Equipment,Sales,567.5,Net 60,55.0,11,4,60,False
 24309,2025-11-25,Keystone Print Shop,Office Supplies,Finance,66.52,Net 15,0.0,11,4,15,False
 24310,2025-11-25,Cobalt Software Co,Software,Information Technology,22734.85,Net 30,27.0,11,4,30,False
@@ -4307,6 +4349,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24387,2025-11-30,Ybor Deli Co,Meals,Human Resources,29.03,Net 15,7.0,11,4,15,False
 24388,2025-12-01,Meridian Advisory,Consulting,Information Technology,7822.16,Net 60,59.0,12,4,60,False
 24389,2025-12-01,Redfern Equipment,Equipment,Finance,8496.61,Net 60,61.0,12,4,60,True
+24390,2025-12-01,Keystone Print Shop,Office Supplies,Operations,917.15,Net 15,22.0,12,4,15,True
 24391,2025-12-01,Skyway Air Partners,Travel,Sales,652.8,Net 30,39.0,12,4,30,True
 24392,2025-12-01,Ironwood Machinery,Equipment,Operations,5200.07,Net 60,63.0,12,4,60,True
 24393,2025-12-01,Ybor Deli Co,Meals,Human Resources,1266.58,Net 15,19.0,12,4,15,True
@@ -4484,6 +4527,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24566,2025-12-11,Skyway Air Partners,Travel,Finance,883.93,Net 30,43.0,12,4,30,True
 24567,2025-12-11,Ironwood Machinery,Equipment,Operations,403.09,Net 60,65.0,12,4,60,True
 24568,2025-12-11,Lighthouse Media,Marketing,Human Resources,5055.13,Net 30,27.0,12,4,30,False
+24569,2025-12-11,Pelican Utilities,Utilities,Sales,536.29,Net 15,24.0,12,4,15,True
 24570,2025-12-11,Harbor Point Supply,Office Supplies,Operations,598.79,Net 30,36.0,12,4,30,True
 24571,2025-12-12,Suncoast Travel Group,Travel,Information Technology,256.85,Net 15,58.0,12,4,15,True
 24572,2025-12-12,Cobalt Software Co,Software,Finance,11456.32,Net 30,32.0,12,4,30,True
@@ -4577,7 +4621,9 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24660,2025-12-16,Skyway Air Partners,Travel,Marketing,785.6,Net 30,33.0,12,4,30,True
 24661,2025-12-16,Lighthouse Media,Marketing,Marketing,12649.03,Net 30,37.0,12,4,30,True
 24662,2025-12-16,Suncoast Travel Group,Travel,Marketing,580.92,Net 15,17.0,12,4,15,True
+24663,2025-12-16,Bayside Telecom,Utilities,Finance,810.53,Net 30,25.0,12,4,30,False
 24664,2025-12-16,Keystone Print Shop,Office Supplies,Sales,536.2,Net 15,16.0,12,4,15,True
+24665,2025-12-16,Keystone Print Shop,Office Supplies,Information Technology,606.36,Net 15,30.0,12,4,15,True
 24666,2025-12-16,Harbor Point Supply,Office Supplies,Operations,38.81,Net 30,34.0,12,4,30,True
 24667,2025-12-16,Skyway Air Partners,Travel,Marketing,293.2,Net 30,45.0,12,4,30,True
 24668,2025-12-16,Keystone Print Shop,Office Supplies,Sales,476.09,Net 15,42.0,12,4,15,True
@@ -4670,6 +4716,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24756,2025-12-20,Harbor Point Supply,Office Supplies,Finance,358.32,Net 30,29.0,12,4,30,False
 24757,2025-12-20,Bayside Telecom,Utilities,Sales,5194.68,Net 30,37.0,12,4,30,True
 24758,2025-12-20,Cobalt Software Co,Software,Finance,14609.65,Net 30,36.0,12,4,30,True
+24759,2025-12-20,Harbor Point Supply,Office Supplies,Human Resources,847.78,Net 30,37.0,12,4,30,True
 24760,2025-12-20,Skyway Air Partners,Travel,Sales,-1820.97,Net 30,25.0,12,4,30,False
 24761,2025-12-20,Pelican Utilities,Utilities,Marketing,386.77,Net 15,17.0,12,4,15,True
 24762,2025-12-21,Skyway Air Partners,Travel,Marketing,697.93,Net 30,32.0,12,4,30,True
@@ -4726,6 +4773,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24813,2025-12-23,Mangrove Catering,Meals,Operations,524.54,Net 15,31.0,12,4,15,True
 24814,2025-12-23,Ironwood Machinery,Equipment,Operations,2440.32,Net 60,63.0,12,4,60,True
 24815,2025-12-24,Redfern Equipment,Equipment,Human Resources,360.14,Net 60,71.0,12,4,60,True
+24816,2025-12-24,Ledgerly Cloud,Software,Operations,224.95,Net 30,30.0,12,4,30,False
 24817,2025-12-24,Harbor Point Supply,Office Supplies,Finance,34.14,Net 30,43.0,12,4,30,True
 24818,2025-12-24,Palm Street Creative,Marketing,Operations,17365.8,Net 30,46.0,12,4,30,True
 24819,2025-12-24,Palm Street Creative,Marketing,Marketing,4164.02,Net 30,25.0,12,4,30,False
@@ -4780,6 +4828,7 @@ invoice_number,invoice_date,vendor,expense_category,department,amount,payment_te
 24868,2025-12-26,Ledgerly Cloud,Software,Sales,5437.22,Net 30,35.0,12,4,30,True
 24869,2025-12-26,Ledgerly Cloud,Software,Information Technology,22993.21,Net 30,34.0,12,4,30,True
 24870,2025-12-26,Harbor Point Supply,Office Supplies,Unknown,489.13,Net 30,41.0,12,4,30,True
+24871,2025-12-26,Ledgerly Cloud,Software,Information Technology,17908.16,Net 30,32.0,12,4,30,True
 24872,2025-12-26,Cobalt Software Co,Software,Information Technology,12150.23,Net 30,32.0,12,4,30,True
 24873,2025-12-27,Ledgerly Cloud,Software,Finance,26991.01,Net 30,25.0,12,4,30,False
 24874,2025-12-27,Bayside Telecom,Utilities,Sales,4703.23,Net 30,34.0,12,4,30,True
